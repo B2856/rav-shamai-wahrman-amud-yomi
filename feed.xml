@@ -8,7 +8,7 @@
     <description>Amud Yomi shiurim by Rabbi Shamai Wahrman.</description>
     <copyright>© Rabbi Shamai Wahrman</copyright>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 17:59:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:23:01 +0000</lastBuildDate>
     <itunes:author>Rabbi Shamai Wahrman</itunes:author>
 
     <itunes:owner>
@@ -27,6 +27,14 @@
       <itunes:category text="Judaism"/>
     </itunes:category>
 
+    <item>
+      <title>Amud Yomi Megilla 5b</title>
+      <description>Amud Yomi Megilla 5b. Source: YUTorah.</description>
+      <pubDate>Sun, 06 Dec 2026 14:19:16 +0000</pubDate>
+      <guid isPermaLink="false">http://media.yutorah.org/yuriets/2026/14221/1199393.MP3</guid>
+      <enclosure url="https://download.yutorah.org/2026/14221/1199393/amud-yomi-megilla-5b.mp3" length="10765953" type="audio/mpeg"/>
+      <link>https://www.yutorah.org/lectures/1199393/Amud-Yomi-Megilla-5b</link>
+    </item>
     <item>
       <title>Amud Yomi Megilla 5a</title>
       <description>Amud Yomi Megilla 5a. Source: YUTorah.</description>
